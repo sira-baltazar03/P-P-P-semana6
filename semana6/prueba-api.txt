@@ -1,0 +1,8 @@
+RESPUESTA DEL SERVIDOR (SEMANA 6)
+Al realizar la petición POST a la ruta http://localhost:3000/registro utilizando Thunder Client y enviando el objeto JSON de prueba, el servidor responde exitosamente con un código de estado 200 OK.
+La respuesta devuelta por la API en formato JSON es:
+{
+  "estado": "Datos recibidos",
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}

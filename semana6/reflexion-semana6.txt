@@ -1,0 +1,7 @@
+Es importante que las plataformas tecnológicas reciban reportes o información de forma
+estructurada porque esto permite que los datos sean organizados, procesados y analizados de
+manera eficiente. Cuando los ciudadanos envían información siguiendo un formato definido, la
+plataforma puede identificar rápidamente el tipo de reporte, clasificarlo, almacenarlo
+correctamente y generar respuestas o acciones más rápidas. Además, los datos estructurados
+facilitan la elaboración de estadísticas, la detección de problemas recurrentes y la toma de
+decisiones basadas en información confiable, mejorando la comunicación entre la ciudadanía y las instituciones u organizaciones responsables.
